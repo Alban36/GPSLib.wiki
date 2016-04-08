@@ -1,14 +1,14 @@
-Welcome to the GPSLib wiki!
+### # # Welcome to the GPSLib wiki!
 
 This wiki is to document the C++ library GPSLib. This library provides the possibility to convert NMEA sentences coming from a GPS device into usage data structure.
 
-Quality goals:
+**Quality goals:**
 * be light (for embedded usage)
 * easy to use
 * well tested (each class as to have automated tests)
 * well documented
 
-Features:
+**Features:**
 * Decode NMEA frames from a string
 * Return is frame is incomplete, faulty (missing checksum)
 * Give access to NMEA frames data via structure
